@@ -79,7 +79,7 @@ if not textos_validos:
 
 
 embeddings = modelo.encode(
-    textos_validos, batch_size=32, show_progress_bar=True, normalize_embeddings=True
+    textos_validos, batch_size = 32, show_progress_bar = True, normalize_embeddings = True
 )
 
 indice = 0
@@ -115,9 +115,9 @@ else:
         resultado = noticias
 
 
-with open("dados_limpos.json", "w", encoding="utf-8") as arquivo:
+with open("dados_limpos.json", "w", encoding = "utf-8") as arquivo:
 
-    json.dump(resultado, arquivo, ensure_ascii=False, indent=4)
+    json.dump(resultado, arquivo, ensure_ascii = False, indent = 4)
 
 vetorizadas = [item for item in noticias if item.get("embedding") is not None]
 
