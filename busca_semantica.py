@@ -67,7 +67,6 @@ if np.any(normas == 0):
 
 vetores = vetores / normas
 
-
 # Função de busca semântica
 def buscar_noticias(consulta, quantidade=3):
 
@@ -96,7 +95,6 @@ def buscar_noticias(consulta, quantidade=3):
         )
 
     return resultados
-
 
 # Consultas de validação
 
