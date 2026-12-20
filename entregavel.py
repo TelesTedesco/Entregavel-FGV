@@ -9,10 +9,7 @@ from sentence_transformers import SentenceTransformer
 with open("noticias_brutas.json", "r", encoding = "utf-8") as arquivo:
     noticias = json.load(arquivo)
 
-print("Arquivo carregado com sucesso!")
-
 print("Total de notícias:", len(noticias))
-
 
 def limpar_texto(texto):
 
@@ -31,11 +28,9 @@ def limpar_texto(texto):
 
     return texto
 
-
 # Definindo os campos utilizados para extração de texto
 
 campos_utilizados = ["id", "titulo", "texto", "categoria", "data", "fonte"]
-
 
 def extrair_texto(item):
 
@@ -57,7 +52,6 @@ def extrair_texto(item):
 for item in noticias:
 
     item["conteudo_limpo"] = extrair_texto(item)
-
 
 textos_validos = [item["conteudo_limpo"] for item in noticias if item["conteudo_limpo"]]
 
