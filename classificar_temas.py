@@ -11,7 +11,6 @@ from sklearn.svm import LinearSVC
 with open("dados_limpos.json", "r", encoding = "utf-8") as arquivo:
     dados = pd.DataFrame(json.load(arquivo)) 
 
-
 def limpar_texto(texto):
 
     if not isinstance(texto, str):
