@@ -8,8 +8,8 @@ from sklearn.model_selection import StratifiedKFold, cross_val_score
 from sklearn.pipeline import Pipeline
 from sklearn.svm import LinearSVC
 
-with open("dados_limpos.json", "r", encoding="utf-8") as arquivo:
-    dados = pd.DataFrame(json.load(arquivo))
+with open("dados_limpos.json", "r", encoding = "utf-8") as arquivo:
+    dados = pd.DataFrame(json.load(arquivo)) 
 
 
 def limpar_texto(texto):
@@ -60,7 +60,7 @@ previsao = model.predict(dados_pred["texto_completo"])
 resultado = (
     pd.DataFrame({"id": dados_pred["id"].values, "categoria_prevista": previsao})
     .sort_values("id")
-    .reset_index(drop=True)
+    .reset_index(drop = True)
 )
 
-resultado.to_csv("previsoes.csv", index=False, encoding="utf-8")
+resultado.to_csv("previsoes.csv", index = False, encoding = "utf-8")
