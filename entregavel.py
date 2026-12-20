@@ -110,7 +110,6 @@ else:
 
 
 with open("dados_limpos.json", "w", encoding = "utf-8") as arquivo:
-
     json.dump(resultado, arquivo, ensure_ascii = False, indent = 4)
 
 vetorizadas = [item for item in noticias if item.get("embedding") is not None]
