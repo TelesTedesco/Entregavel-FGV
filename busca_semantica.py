@@ -119,4 +119,3 @@ for consulta in consultas:
         print(f"\n{posicao}º ARTIGO")
         print("Título:", resultado["titulo"])
         print("Score de similaridade:", round(resultado["score"], 4))
-        print("Conteúdo:", resultado["conteudo"][:500])
